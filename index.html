@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Développeur web full-stack et applications desktop.">
+  <title>Samuel Ledoux-Guffroy — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Décor d'arrière-plan : grille, halos et scanlines -->
+  <div class="background-effects" aria-hidden="true">
+    <div class="side-grid"></div>
+    <div class="side-halo side-halo-left"></div>
+    <div class="side-halo side-halo-right"></div>
+    <div class="bottom-glow"></div>
+    <div class="scanlines"></div>
+  </div>
+
+  <!-- Watermark dragon vectoriel : aucun fichier image externe nécessaire -->
+  <svg class="dragon-watermark" viewBox="0 0 420 720" aria-hidden="true">
+    <defs>
+      <linearGradient id="dragonGradient" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#ff2dac"/>
+        <stop offset=".52" stop-color="#a26bff"/>
+        <stop offset="1" stop-color="#35e0ff"/>
+      </linearGradient>
+    </defs>
+    <g fill="none" stroke="url(#dragonGradient)" stroke-linecap="round" stroke-linejoin="round">
+      <path stroke-width="5" d="M302 70c-55-39-130-17-142 37-8 35 17 61 48 59 29-2 42-31 25-49-13-14-35-9-39 7"/>
+      <path stroke-width="4" d="M206 165c-44 20-67 58-56 94 9 30 43 43 68 26 21-14 20-43 1-52-15-7-31 2-31 17"/>
+      <path stroke-width="5" d="M218 282c61-8 112 26 112 76 0 38-34 65-68 53-27-10-33-42-13-58 15-12 37-6 40 11"/>
+      <path stroke-width="4" d="M249 410c-65 3-112 47-101 94 8 34 44 51 73 33 23-14 24-46 4-57-16-9-35 0-36 17"/>
+      <path stroke-width="5" d="M190 533c-36 37-37 88-2 111 27 18 64 7 72-22 7-23-11-43-31-37"/>
+      <path stroke-width="3" d="M286 91l55-34-20 58 48 25-64 4M164 220l-62-25 16 59-53 28 69-2M327 342l58-33-14 62 44 19-64 13M148 464l-62-17 27 53-44 35 68-13"/>
+      <path stroke-width="2" d="M235 116l28-38 7 48M178 315l-35-30-4 46M287 463l36-34 2 47M206 601l-32 35 46-2"/>
+    </g>
+    <g fill="url(#dragonGradient)">
+      <circle cx="238" cy="111" r="5"/><circle cx="183" cy="251" r="4"/>
+      <circle cx="293" cy="382" r="5"/><circle cx="171" cy="497" r="4"/>
+      <circle cx="258" cy="622" r="5"/>
+    </g>
+  </svg>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#hero" class="logo"><span class="logo-mark">◇</span><span class="logo-text">Samuel Ledoux-Guffroy</span></a>
+      <nav class="main-nav" aria-label="Navigation principale">
+        <a href="#about">À propos</a>
+        <a href="#skills">Compétences</a>
+        <a href="#projects">Projets</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="hero" class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <p class="hero-kicker">Développement web & applications</p>
+          <h1>Je construis des interfaces <span class="gradient-text">sombres, nettes et efficaces.</span></h1>
+          <p class="hero-sub">Développeur web full-stack et applications desktop. J’aime les expériences claires, les architectures solides et les outils qui répondent à de vrais besoins.</p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn primary">Voir mes projets</a>
+            <a href="#contact" class="btn ghost">Me contacter</a>
+          </div>
+          <div class="hero-tags"><span>Full-stack</span><span>Applications desktop</span><span>Interfaces sur mesure</span></div>
+        </div>
+        <div class="hero-orbit" aria-hidden="true">
+          <div class="orbit-core"></div><div class="orbit-ring orbit-ring-1"></div><div class="orbit-ring orbit-ring-2"></div>
+          <span class="orbit-chip chip-top">WEB</span><span class="orbit-chip chip-right">API</span>
+          <span class="orbit-chip chip-bottom">APPS</span><span class="orbit-chip chip-left">CODE</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container two-cols">
+        <div>
+          <p class="section-kicker">01 / Présentation</p>
+          <h2>À propos</h2>
+          <p>Je m’intéresse à la conception et au développement de produits numériques utiles : interfaces web, plateformes complètes et applications de bureau.</p>
+          <p>Je privilégie la simplicité technique, une expérience utilisateur cohérente et une communication claire tout au long d’un projet.</p>
+        </div>
+        <aside class="about-highlight">
+          <h3>Ce que je recherche</h3>
+          <ul>
+            <li>Des projets concrets et bien définis</li>
+            <li>Des outils métier et applications sur mesure</li>
+            <li>Des collaborations transparentes</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <section id="skills" class="section">
+      <div class="container section-inner">
+        <div><p class="section-kicker">02 / Stack</p><h2>Compétences</h2>
+          <p class="section-subtitle">Une base full-stack, complétée par le développement d’applications desktop.</p></div>
+        <div class="grid skills-grid">
+          <article class="card skill-card"><h3>Front-end</h3><ul><li>HTML5 / CSS3</li><li>JavaScript moderne</li><li>React ou Svelte</li><li>Responsive design & accessibilité</li></ul></article>
+          <article class="card skill-card"><h3>Applications</h3><ul><li>JAVA</li><li>Applications multiplateformes</li><li>Stockage local</li></ul></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="container section-inner">
+        <div><p class="section-kicker">03 / Réalisations</p><h2>Projets</h2>
+          <p class="section-subtitle">Quelques réalisations et expérimentations. Chaque carte renvoie directement vers son dépôt GitHub.</p></div>
+        <div class="grid projects-grid">
+          <article class="card project-card"><div class="project-header"><h3>Application de location</h3><span class="project-tag">APP</span></div><p class="project-desc">Application de location d'équipement de snowboard avec le profil de la personne et les outils permettant de calculer le coût de location</p><div class="project-meta">HTML · CSS · JavaScript · API</div><a class="project-link" href="https://github.com/ton-pseudo/neon-dashboard" target="_blank" rel="noopener noreferrer">Voir sur GitHub <span>↗</span></a></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section section-contact">
+      <div class="container contact-inner">
+        <p class="section-kicker">04 / Contact</p><h2>Un projet en tête ?</h2>
+        <p class="section-subtitle">Pour discuter d’un site web, d’une application ou d’un outil sur mesure :</p>
+        <div class="contact-block card">
+          <p class="contact-line"><span class="contact-label">Email</span><a href="mailto:sam.ledoux@ikmail.com">sam.ledoux@ikmail.com</a></p>
+          <p class="contact-line"><span class="contact-label">GitHub</span><a href="https://github.com/sam-ledoux-guffroy" target="_blank" rel="noopener noreferrer">github.com/sam-ledoux-guffroy</a></p>
+        </div>
+        <p class="contact-note">Une demande claire et quelques informations sur le besoin sont le meilleur point de départ.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="container footer-inner"><p>© <span id="year">2026</span> — Portfolio développeur.</p></div></footer>
+</body>
+</html>
