@@ -115,6 +115,8 @@ h2 { margin-bottom: .6rem; font-size: clamp(1.9rem, 3vw, 2.5rem); line-height: 1
 .btn.primary:hover { box-shadow: 0 0 30px rgba(255,45,172,.48); }
 .btn.ghost { border: 1px solid rgba(255,255,255,.18); background: rgba(255,255,255,.035); }
 .btn.ghost:hover { border-color: var(--cyan); }
+.btn.cv { gap: .45rem; color: var(--cyan); border: 1px solid rgba(53,224,255,.45); background: rgba(53,224,255,.06); }
+.btn.cv:hover { border-color: var(--cyan); box-shadow: 0 0 22px rgba(53,224,255,.25); }
 .hero-tags { display: flex; flex-wrap: wrap; gap: .5rem; }
 .hero-tags span { border: 1px solid var(--border); border-radius: 999px; padding: .25rem .75rem; color: var(--muted); font-size: .78rem; background: rgba(53,224,255,.045); }
 
